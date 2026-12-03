@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CartButton } from "../cart/CartButton";
+import { CartSheet } from "../cart/CartSheet";
 
 export function Navbar() {
   return (
@@ -8,7 +8,7 @@ export function Navbar() {
         <Link href="/" className="text-lg font-semibold">
           Lucidly
         </Link>
-        <CartButton />  
+        <CartSheet />
       </nav>
     </header>
   );

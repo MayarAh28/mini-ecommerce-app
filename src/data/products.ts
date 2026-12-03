@@ -6,7 +6,7 @@ export const products: Product[] = [
     name: "Wireless Headphones",
     description:
       "Over-ear headphones with active noise cancellation and 30-hour battery life.",
-    price: 12900,
+    price: 129,
     image: "/products/product-1.jpg",
   },
   {
@@ -14,7 +14,7 @@ export const products: Product[] = [
     name: "Mechanical Keyboard",
     description:
       "Compact 75% layout with hot-swappable switches and a solid aluminum case.",
-    price: 8900,
+    price: 89,
     image: "/products/product-1.jpg",
   },
   {
@@ -22,7 +22,7 @@ export const products: Product[] = [
     name: "Smart Watch",
     description:
       "Track workouts, sleep, and notifications with a bright always-on display.",
-    price: 19900,
+    price: 199,
     image: "/products/product-1.jpg",
   },
   {
@@ -30,7 +30,7 @@ export const products: Product[] = [
     name: "Portable Speaker",
     description:
       "Water-resistant Bluetooth speaker with deep bass and 12 hours of playtime.",
-    price: 5900,
+    price: 59,
     image: "/products/product-1.jpg",
   },
   {
@@ -38,7 +38,7 @@ export const products: Product[] = [
     name: "Laptop Stand",
     description:
       "Adjustable aluminum stand that improves posture and keeps your laptop cool.",
-    price: 3900,
+    price: 39,
     image: "/products/product-1.jpg",
   },
   {
@@ -46,7 +46,7 @@ export const products: Product[] = [
     name: "Wireless Mouse",
     description:
       "Ergonomic mouse with silent clicks and a rechargeable battery.",
-    price: 2900,
+    price: 29,
     image: "/products/product-1.jpg",
   },
   {
@@ -54,7 +54,7 @@ export const products: Product[] = [
     name: "USB-C Hub",
     description:
       "Seven-in-one hub with HDMI, SD card reader, and 100W power delivery.",
-    price: 4900,
+    price: 49,
     image: "/products/product-1.jpg",
   },
   {
@@ -62,7 +62,7 @@ export const products: Product[] = [
     name: "Webcam HD",
     description:
       "1080p webcam with a built-in microphone and automatic light correction.",
-    price: 6900,
+    price: 69,
     image: "/products/product-1.jpg",
   },
 ];
