@@ -9,13 +9,14 @@ type ProductCardProps = {
 
 export function ProductCard({ product }: ProductCardProps) {
   return (
-    <Link href={`/productt/${product.id}`}>
+    <Link href={`/product/${product.id}`}>
       <Card>
         <div className="relative aspect-square">
           <Image
             src={product.image}
             alt={product.name}
             fill
+            sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
             className="object-cover"
           />
         </div>
