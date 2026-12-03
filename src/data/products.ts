@@ -1,6 +1,6 @@
 import type { Product } from "@/types/product";
 
-const products: Product[] = [
+export const products: Product[] = [
   {
     id: "1",
     name: "Wireless Headphones",
@@ -66,4 +66,5 @@ const products: Product[] = [
     image: "https://picsum.photos/seed/webcam/600/600",
   },
 ];
+
 
