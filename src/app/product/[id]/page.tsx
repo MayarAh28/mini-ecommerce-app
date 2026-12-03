@@ -1,5 +1,6 @@
-export const instant = false
+export const instant = false;
 
+import { AddToCartButton } from "@/components/products/AddToCartButton";
 import { getProductById } from "@/services/products";
 import Image from "next/image";
 import Link from "next/link";
@@ -38,6 +39,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <h1 className="text-3xl font-bold">{product.name}</h1>
           <p className="text-2xl">${product.price}</p>
           <p>{product.description}</p>
+          <AddToCartButton product={product} />
         </div>
       </div>
     </div>
