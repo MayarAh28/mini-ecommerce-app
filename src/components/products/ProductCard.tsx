@@ -11,7 +11,7 @@ export function ProductCard({ product }: ProductCardProps) {
   return (
     <Link href={`/productt/${product.id}`}>
       <Card>
-        <div>
+        <div className="relative aspect-square">
           <Image
             src={product.image}
             alt={product.name}
@@ -19,9 +19,9 @@ export function ProductCard({ product }: ProductCardProps) {
             className="object-cover"
           />
         </div>
-        <CardContent>
-          <h2>{product.name}</h2>
-          <p>${product.price}</p>
+        <CardContent className="p-4">
+          <h2 className="font-semibold">{product.name}</h2>
+          <p className="text-gray-900">${product.price}</p>
         </CardContent>
       </Card>
     </Link>
