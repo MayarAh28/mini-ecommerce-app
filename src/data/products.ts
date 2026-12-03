@@ -7,7 +7,7 @@ export const products: Product[] = [
     description:
       "Over-ear headphones with active noise cancellation and 30-hour battery life.",
     price: 12900,
-    image: "https://picsum.photos/seed/headphones/600/600",
+    image: "/products/product-1.jpg",
   },
   {
     id: "2",
@@ -15,7 +15,7 @@ export const products: Product[] = [
     description:
       "Compact 75% layout with hot-swappable switches and a solid aluminum case.",
     price: 8900,
-    image: "https://picsum.photos/seed/keyboard/600/600",
+    image: "/products/product-1.jpg",
   },
   {
     id: "3",
@@ -23,7 +23,7 @@ export const products: Product[] = [
     description:
       "Track workouts, sleep, and notifications with a bright always-on display.",
     price: 19900,
-    image: "https://picsum.photos/seed/watch/600/600",
+    image: "/products/product-1.jpg",
   },
   {
     id: "4",
@@ -31,7 +31,7 @@ export const products: Product[] = [
     description:
       "Water-resistant Bluetooth speaker with deep bass and 12 hours of playtime.",
     price: 5900,
-    image: "https://picsum.photos/seed/speaker/600/600",
+    image: "/products/product-1.jpg",
   },
   {
     id: "5",
@@ -39,7 +39,7 @@ export const products: Product[] = [
     description:
       "Adjustable aluminum stand that improves posture and keeps your laptop cool.",
     price: 3900,
-    image: "https://picsum.photos/seed/stand/600/600",
+    image: "/products/product-1.jpg",
   },
   {
     id: "6",
@@ -47,7 +47,7 @@ export const products: Product[] = [
     description:
       "Ergonomic mouse with silent clicks and a rechargeable battery.",
     price: 2900,
-    image: "https://picsum.photos/seed/mouse/600/600",
+    image: "/products/product-1.jpg",
   },
   {
     id: "7",
@@ -55,7 +55,7 @@ export const products: Product[] = [
     description:
       "Seven-in-one hub with HDMI, SD card reader, and 100W power delivery.",
     price: 4900,
-    image: "https://picsum.photos/seed/hub/600/600",
+    image: "/products/product-1.jpg",
   },
   {
     id: "8",
@@ -63,8 +63,6 @@ export const products: Product[] = [
     description:
       "1080p webcam with a built-in microphone and automatic light correction.",
     price: 6900,
-    image: "https://picsum.photos/seed/webcam/600/600",
+    image: "/products/product-1.jpg",
   },
 ];
-
-
